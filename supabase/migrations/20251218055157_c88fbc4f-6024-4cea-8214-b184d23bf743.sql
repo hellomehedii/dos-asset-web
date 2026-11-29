@@ -7,7 +7,8 @@ CREATE TABLE public.site_settings (
   logo_url TEXT,
   primary_color TEXT DEFAULT '#009bfe',
   phone TEXT DEFAULT '+880 1234 567 890',
-  email TEXT DEFAULT 'info@dos.com',
+  email TEXT DEFAULT 'dos.asset.development@gmail.com
+',
   address TEXT DEFAULT 'House 45, Road 12, Sector 7, Uttara, Dhaka 1230',
   google_analytics_id TEXT,
   meta_pixel_id TEXT,
