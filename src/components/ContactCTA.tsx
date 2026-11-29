@@ -49,7 +49,7 @@ const ContactCTA = () => {
                   </div>
                   <div>
                     <p className="text-sm text-primary-foreground/70">Email Us</p>
-                    <p className="font-semibold">info@dos.com</p>
+                    <p className="font-semibold">dos.asset.development@gmail.com</p>
                   </div>
                 </a>
 
