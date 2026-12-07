@@ -22,6 +22,14 @@ const RealtimeInvalidation = () => {
       )
       .on(
         "postgres_changes",
+        { event: "*", schema: "public", table: "homepage_popup" },
+        () => {
+          queryClient.invalidateQueries({ queryKey: ["homepage-popup"] });
+          queryClient.invalidateQueries({ queryKey: ["homepage-popup-admin"] });
+        }
+      )
+      .on(
+        "postgres_changes",
         { event: "*", schema: "public", table: "hero_content" },
         () => {
           queryClient.invalidateQueries({ queryKey: ["hero-content"] });

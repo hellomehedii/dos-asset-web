@@ -248,6 +248,81 @@ export type Database = {
         }
         Relationships: []
       }
+      homepage_popup: {
+        Row: {
+          background_color: string
+          created_at: string
+          cta_enabled: boolean
+          cta_link: string | null
+          cta_text: string | null
+          display_frequency: "every_visit" | "once_per_session" | "once_per_visitor"
+          end_date: string | null
+          heading: string
+          id: string
+          is_active: boolean
+          overlay_color: string
+          overlay_opacity: number
+          popup_delay: number
+          popup_width: number
+          show_on_desktop: boolean
+          show_on_homepage: boolean
+          show_on_mobile: boolean
+          start_date: string | null
+          updated_at: string
+          video_aspect_ratio: "16:9" | "4:3" | "1:1" | "9:16"
+          video_enabled: boolean
+          youtube_url: string | null
+        }
+        Insert: {
+          background_color?: string
+          created_at?: string
+          cta_enabled?: boolean
+          cta_link?: string | null
+          cta_text?: string | null
+          display_frequency?: "every_visit" | "once_per_session" | "once_per_visitor"
+          end_date?: string | null
+          heading?: string
+          id?: string
+          is_active?: boolean
+          overlay_color?: string
+          overlay_opacity?: number
+          popup_delay?: number
+          popup_width?: number
+          show_on_desktop?: boolean
+          show_on_homepage?: boolean
+          show_on_mobile?: boolean
+          start_date?: string | null
+          updated_at?: string
+          video_aspect_ratio?: "16:9" | "4:3" | "1:1" | "9:16"
+          video_enabled?: boolean
+          youtube_url?: string | null
+        }
+        Update: {
+          background_color?: string
+          created_at?: string
+          cta_enabled?: boolean
+          cta_link?: string | null
+          cta_text?: string | null
+          display_frequency?: "every_visit" | "once_per_session" | "once_per_visitor"
+          end_date?: string | null
+          heading?: string
+          id?: string
+          is_active?: boolean
+          overlay_color?: string
+          overlay_opacity?: number
+          popup_delay?: number
+          popup_width?: number
+          show_on_desktop?: boolean
+          show_on_homepage?: boolean
+          show_on_mobile?: boolean
+          start_date?: string | null
+          updated_at?: string
+          video_aspect_ratio?: "16:9" | "4:3" | "1:1" | "9:16"
+          video_enabled?: boolean
+          youtube_url?: string | null
+        }
+        Relationships: []
+      }
       management_team: {
         Row: {
           bio: string | null

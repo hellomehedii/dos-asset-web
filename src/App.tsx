@@ -41,6 +41,7 @@ const PageSeoManager = lazy(() => import("./pages/admin/PageSeoManager"));
 const HeroManager = lazy(() => import("./pages/admin/HeroManager"));
 const AboutManager = lazy(() => import("./pages/admin/AboutManager"));
 const ContactMessagesManager = lazy(() => import("./pages/admin/ContactMessagesManager"));
+const HomepagePopupManager = lazy(() => import("./pages/admin/HomepagePopupManager"));
 
 // =============================================================
 
@@ -126,6 +127,7 @@ const AppWrapper = () => {
             <Route path="hero" element={<HeroManager />} />
             <Route path="about" element={<AboutManager />} />
             <Route path="messages" element={<ContactMessagesManager />} />
+            <Route path="homepage-popup" element={<HomepagePopupManager />} />
           </Route>
           <Route path="*" element={<NotFound />} />
             </Routes>

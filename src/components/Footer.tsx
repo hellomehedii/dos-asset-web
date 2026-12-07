@@ -32,7 +32,7 @@ const Footer = () => {
           <div className="flex items-center gap-3">
            
              <p className="text-white/60 text-sm ">
-             A sister concern of <a href="https://dhaka-open-studio.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">DOS GROUP</a>
+             A sister concern of <a href="https://www.dos.com.bd/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">DOS GROUP</a>
             </p>
             
           </div>

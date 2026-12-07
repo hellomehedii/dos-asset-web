@@ -8,6 +8,7 @@ import LatestBlogs from "@/components/LatestBlogs";
 import Footer from "@/components/Footer";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { usePageSeo } from "@/hooks/usePageSeo";
+import HomepagePopup from "@/components/HomepagePopup";
 
 const Index = () => {
 const { data: settings } = useSiteSettings();
@@ -60,6 +61,7 @@ return (
         <LatestBlogs /> */}
         {/* <Footer /> */}
       </main>
+      <HomepagePopup />
     </>
   );
 };

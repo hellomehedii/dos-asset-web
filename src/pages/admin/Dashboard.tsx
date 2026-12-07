@@ -12,7 +12,8 @@ import {
   Settings,
   Share2,
   Search,
-  MessageSquare
+  MessageSquare,
+  Megaphone,
 } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
@@ -24,6 +25,7 @@ const navItems = [
   { icon: Building2, label: "Projects", path: "/admin/projects" },
   { icon: FileText, label: "Blog Posts", path: "/admin/blogs" },
   { icon: MessageSquare, label: "Contact Messages", path: "/admin/messages" },
+  { icon: Megaphone, label: "Homepage Popup Management", path: "/admin/homepage-popup" },
   { icon: Users, label: "Team", path: "/admin/team" },
   { icon: Search, label: "Page SEO", path: "/admin/seo" },
   { icon: Settings, label: "Site Settings", path: "/admin/settings" },
