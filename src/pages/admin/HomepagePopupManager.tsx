@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Save, Video } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -61,6 +61,7 @@ const HomepagePopupManager = () => {
   const { toast } = useToast();
   const queryClient = useQueryClient();
   const [formData, setFormData] = useState<PopupFormData>(defaults);
+  const hasUnsavedChanges = useRef(false);
 
   const { data: popup, isLoading, error: loadError } = useQuery({
     queryKey: ["homepage-popup-admin"],
@@ -72,7 +73,7 @@ const HomepagePopupManager = () => {
   });
 
   useEffect(() => {
-    if (!popup) return;
+    if (!popup || hasUnsavedChanges.current) return;
     setFormData({
       is_active: popup.is_active,
       heading: popup.heading,
@@ -116,6 +117,7 @@ const HomepagePopupManager = () => {
       }
     },
     onSuccess: () => {
+      hasUnsavedChanges.current = false;
       queryClient.invalidateQueries({ queryKey: ["homepage-popup"] });
       queryClient.invalidateQueries({ queryKey: ["homepage-popup-admin"] });
       toast({ title: "Homepage popup settings saved." });
@@ -126,6 +128,7 @@ const HomepagePopupManager = () => {
   });
 
   const setField = <K extends keyof PopupFormData>(key: K, value: PopupFormData[K]) => {
+    hasUnsavedChanges.current = true;
     setFormData((current) => ({ ...current, [key]: value }));
   };
 
